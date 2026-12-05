@@ -1,0 +1,7 @@
+- [x] Base do projeto (dependências, schema, migração)
+- [x] Testes (RED)
+- [x] Config, hash, tokens
+- [x] Autenticação
+- [x] Usuários (admin) e tarefas
+- [x] Verificação manual, revisão de segurança, README
+- [ ] Varredura de segredos, GitHub, rascunho do LinkedIn
